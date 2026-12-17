@@ -7,7 +7,7 @@ on:
 jobs:
   build:
     strategy:
-      fail-fast: false/Users/paws/Desktop/build-mac.yml
+      fail-fast: false
       matrix:
         include:
           - {runner: macos-latest, name: AppleSilicon}
@@ -44,3 +44,4 @@ jobs:
           name: SoundCheck-${{ matrix.name }}-build${{ github.run_number }}
           path: '*.dmg'
           if-no-files-found: error
+
